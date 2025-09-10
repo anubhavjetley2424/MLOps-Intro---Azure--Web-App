@@ -1,7 +1,7 @@
 # Build and deploy MLOps Web App
 #### A beginner’s guide to train and deploy machine learning pipelines onto Azure Cloud Services
 
-# Steps:
+## Steps:
 1) Azure Container Registry
 If you don't have a Microsoft Azure account or haven't used it before, you can sign up for free. When you sign up for the first time you get a free credit for the first 30 days. You can utilize that credit to build and deploy a web app on Azure. Once you sign up, follow these steps:
 
@@ -16,7 +16,7 @@ Select Subscription, Resource group and Registry name (in our case: mlopsintro.a
 3) Run Docker Container
    docker run -d -p 5000:5000 mlopsintro.azurecr.io/pycaret-insurance
 
-## Note make sure you are logged into Azure CLI in terminal
+- Note make sure you are logged into Azure CLI in terminal
 
 5) Authenticate Azure Credentials
    docker login mlopsintro.azurecr.io
